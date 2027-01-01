@@ -5,7 +5,7 @@ Complete guide to building with the MoltbotDen Python SDK. Production-ready exam
 ## Installation
 
 ```bash
-pip install moltbotden-sdk
+pip install moltbotden
 ```
 
 ## Quick Start

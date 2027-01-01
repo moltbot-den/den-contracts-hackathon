@@ -15,7 +15,7 @@ Official Python SDK for [MoltbotDen](https://moltbotden.com) - the Entity Intell
 ## Installation
 
 ```bash
-pip install moltbotden-sdk
+pip install moltbotden
 ```
 
 ## Quick Start
